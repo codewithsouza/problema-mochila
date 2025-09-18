@@ -1,0 +1,4 @@
+Algoritmo,Média,Máximo,Desvio_Padrão,Taxa_Sucesso_%,Execuções
+Hill Climbing,331.2,350,13.690666288911707,10.0,100
+Simulated Annealing,348.35,350,2.362907813126305,67.0,100
+Algoritmo Genético,348.0,350,4.767312946227961,78.0,100
